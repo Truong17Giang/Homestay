@@ -1,0 +1,34 @@
+# Ignore user uploads and dynamic files
+uploads/
+assets/img-views/
+images/
+img/
+public/images/
+public/location-img/
+public/testimonials/
+public/uu-dai/
+
+# Ignore server/system folders
+xampp/
+webalizer/
+
+# Ignore library folders if managed by Composer
+libraries/PHPMailer/
+libraries/PhpSpreadsheet/
+libraries/simple-cache-master/
+libraries/ZipStream-PHP-main/
+
+# Ignore sensitive config files
+php.config.ini
+.env
+
+# Ignore log and cache files
+*.log
+*.cache
+
+# Ignore IDE and OS files
+.DS_Store
+Thumbs.db
+
+# Ignore dashboard phpinfo
+/dashboard/phpinfo.php
